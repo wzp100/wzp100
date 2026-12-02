@@ -11,6 +11,13 @@
 | [NightDisplay](https://github.com/wzp100/NightDisplay) | 在 Windows 实体屏与虚拟屏之间切换，让后台任务继续运行，支持自动恢复实体屏。 |
 | [BiliMemo · B 站评论记忆](https://github.com/wzp100/bili-comment-memory) | 在本机 SQLite 保存浏览时看到的 B 站评论，支持跨视频回看和搜索。 |
 
+## 实用小工具
+
+- [TitanArmyControl](https://github.com/wzp100/TitanArmyControl) · 泰坦军团显示器控制工具，可在 macOS 和 Windows 上调节亮度与对比度。
+- [OtpClipboard](https://github.com/wzp100/OtpClipboard) · Windows 验证码助手，在本机从「手机连接」通知中识别并复制验证码。
+- [Attention](https://github.com/wzp100/attention) · 桌面悬浮任务提醒工具，支持置顶便签、任务计时和超时提醒。
+- [todo-actions](https://github.com/wzp100/todo-actions) · 可导入自动化平台的 Microsoft To Do 接口定义，支持查询、新建和更新待办。
+
 ## 校园工具
 
 - [西北大学教务助手](https://github.com/wzp100/nwu-jwgl-helper) · 查询重修成绩、导出成绩分项、查看课程成绩构成。
